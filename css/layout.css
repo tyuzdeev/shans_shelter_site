@@ -104,14 +104,17 @@
   margin: 28px 0 8px;
 }
 
-.lives i {
+.lives button {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
   width: 16px;
   height: 16px;
   border-radius: 50%;
   background: #fff;
 }
 
-.lives i:last-child {
+.lives button:last-child {
   background: var(--apricot);
   box-shadow: 0 0 0 4px #fff;
 }
@@ -152,4 +155,12 @@ footer {
   text-align: center;
   background: var(--green);
   color: var(--mint);
+}
+
+.lives button:hover {
+  transform: scale(1.3);
+}
+
+.lives button.lived {
+  background: var(--apricot);
 }
