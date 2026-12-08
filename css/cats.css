@@ -1,0 +1,86 @@
+/* Карточки кошек */
+
+.cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.cat {
+  padding: 10px 10px 18px;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: var(--mint-light);
+  border: 2px solid transparent;
+  border-radius: 999px 999px 24px 24px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.cat:hover {
+  border-color: #7fc9ae;
+}
+
+.cat img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 999px 999px 16px 16px;
+}
+
+.cat-info {
+  padding: 14px 8px 0;
+}
+
+.cat-info h3 {
+  margin: 0;
+}
+
+.cat-info p {
+  margin: 4px 0 0;
+}
+
+/* Окно с кошкой */
+
+dialog {
+  width: min(760px,94vw);
+  max-height: 92vh;
+  padding: 28px;
+  border: 0;
+  border-radius: 28px;
+  color: var(--text);
+}
+
+dialog::backdrop {
+  background: rgba(31,79,67,.65);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--mint);
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+}

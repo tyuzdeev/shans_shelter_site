@@ -1,0 +1,97 @@
+/* Цвета и шрифт заголовков */
+
+:root {
+  --mint: #c5eadb;
+  --mint-light: #eefaf5;
+  --green: #1f4f43;
+  --text: #2c403b;
+  --apricot: #ffc48c;
+  --pink: #ffe3e3;
+  --head: "Pangolin","Ubuntu",sans-serif;
+}
+
+/* Общее */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  font: 17px/1.65 "Ubuntu",system-ui,sans-serif;
+  color: var(--text);
+  background: var(--mint-light);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #19705a;
+}
+
+:focus-visible {
+  outline: 3px solid #19705a;
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--head);
+  font-weight: 400;
+  color: var(--green);
+  line-height: 1.15;
+  margin: 0 0 14px;
+}
+
+h1 {
+  font-size: clamp(2.5rem,6vw,4.4rem);
+}
+
+h2 {
+  font-size: clamp(2rem,4vw,2.7rem);
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+/* Кнопки */
+
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 99px;
+  background: var(--apricot);
+  color: #4a2808;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background .2s;
+}
+
+.btn:hover {
+  background: #ffb06a;
+}
+
+.btn-line {
+  background: #fff;
+  color: var(--green);
+}
+
+.btn-line:hover {
+  background: var(--mint-light);
+}
