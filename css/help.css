@@ -95,3 +95,11 @@ summary {
   padding: 0;
   overflow-wrap: anywhere;
 }
+
+.req dd {
+  cursor: copy;
+}
+
+.req dd.copied::after {
+  content: " скопировано ✓";
+}

@@ -84,3 +84,21 @@ dialog::backdrop {
   object-fit: cover;
   border-radius: 16px;
 }
+
+.cat a {
+  text-decoration: none;
+  text-align: center;
+}
+
+.chip {
+  font: inherit;
+  padding: 6px 16px;
+  border: 2px solid var(--mint);
+  border-radius: 99px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--mint);
+}
