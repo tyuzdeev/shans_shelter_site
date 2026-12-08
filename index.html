@@ -8,12 +8,13 @@
 <link rel="icon" href="images/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pangolin&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Pangolin&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/cats.css">
 <link rel="stylesheet" href="css/help.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/cozy.css">
 </head>
 <body>
 
@@ -33,20 +34,29 @@
   </div>
   <div class="window"><img src="images/cats/lola-1.jpg" alt="Чёрная кошка Лола на руках у волонтёра"></div>
 </section></div>
+<div class="facts-row">
+  <p><b>с 2016</b>спасаем кошек</p>
+  <p><b>60-100</b>хвостов обычно живёт у нас</p>
+  <p><b>1 звонок</b>и можно договориться о встрече</p>
+</div>
+
 <section id="about" class="block narrow">
   <h2>О приюте</h2>
   <p>Мы работаем с 2016 года. Государство нас не финансирует: приют существует на помощь неравнодушных людей.</p>
   <p>Обычно у нас живёт от 60 до 100 кошек. Им постоянно нужны корм, лечение и забота.</p>
 </section>
-<section class="block tint"><h2>Ждут вас</h2><div id="cat-list" class="cats" data-limit="3"></div><p><a class="btn" href="cats.html">Все кошки</a></p></section>
+<section class="block tint"><h2>Ждут вас</h2><p class="hand">нажмите на фото, там вся история ↓</p><div id="cat-list" class="cats" data-limit="3"></div><p><a class="btn" href="cats.html">Все кошки</a> <a class="btn btn-line" id="random-cat" href="cats.html">Познакомь меня с кем-нибудь 🎲</a></p></section>
 </main>
 
 <footer>
   <p>АНО Приют для кошек «Шанс на десятую жизнь», Новосибирск, с 2016 года</p>
+  <p class="hand">мур, спасибо что заглянули 🐾</p>
+  <p><a href="https://t.me/tenlifechance">Telegram</a> <a href="https://vk.com/club186720034">ВКонтакте</a> <a href="tel:+79537649549">+7 953 764-95-49</a></p>
 </footer>
 
 <script src="js/data/cats.js"></script>
 <script src="js/cards.js"></script>
+<script src="js/random.js"></script>
 <script src="js/lives.js"></script>
 </body>
 </html>
