@@ -1,0 +1,155 @@
+/* Шапка */
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 20px;
+  padding: 10px 5vw;
+  background: #fff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 1.2rem var(--head);
+  color: var(--green);
+  text-decoration: none;
+}
+
+.brand img {
+  border-radius: 50%;
+}
+
+.top nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.top nav a {
+  padding: 6px 14px;
+  border-radius: 99px;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.top nav a:hover {
+  background: var(--mint);
+}
+
+/* Главный экран */
+
+.hero-wrap {
+  background: var(--mint);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 64px 5vw;
+}
+
+.window {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  justify-self: center;
+  margin-top: 24px;
+}
+
+.window::before,
+.window::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  width: 34%;
+  aspect-ratio: 1;
+  background: #fff;
+  clip-path: polygon(50% 0,100% 100%,0 100%);
+}
+
+.window::before {
+  left: 3%;
+  transform: rotate(-24deg);
+}
+
+.window::after {
+  right: 3%;
+  transform: rotate(24deg);
+}
+
+.window img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border: 10px solid #fff;
+  border-radius: 999px 999px 28px 28px;
+}
+
+.lives {
+  display: flex;
+  gap: 8px;
+  margin: 28px 0 8px;
+}
+
+.lives i {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.lives i:last-child {
+  background: var(--apricot);
+  box-shadow: 0 0 0 4px #fff;
+}
+
+.lives-text {
+  margin: 0;
+  font: 1.15rem var(--head);
+  color: var(--green);
+}
+
+/* Секции */
+
+.block {
+  padding: 72px max(5vw,calc((100% - 1100px)/2));
+}
+
+.narrow {
+  max-width: 820px;
+  margin: auto;
+  padding-inline: 5vw;
+}
+
+.tint {
+  background: #fff;
+}
+
+.note {
+  font-size: .95rem;
+  background: var(--pink);
+  padding: 14px 18px;
+  border-radius: 16px;
+}
+
+/* Подвал */
+
+footer {
+  padding: 32px 5vw;
+  text-align: center;
+  background: var(--green);
+  color: var(--mint);
+}

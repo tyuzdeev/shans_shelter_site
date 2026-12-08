@@ -1,0 +1,22 @@
+/* Мобильные и доступность */
+
+@media(max-width:760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-block: 36px;
+  }
+
+  .top {
+    position: static;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+}
