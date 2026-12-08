@@ -38,34 +38,3 @@ const cats = [
     story: "С детства Томас не знал ничего хорошего. Лучшее, что с ним случилось, это приют: добрые люди спасли его, кастрировали и привезли в дом. Теперь он сыт и в тепле, но очень-очень-очень нуждается в своём человеке. Берёшь его на руки, и он вжимается в тебя всем маленьким тельцем."
   }
 ];
-
-const list = document.getElementById("cat-list");
-const dialog = document.getElementById("cat-dialog");
-const body = document.getElementById("cat-body");
-
-cats.forEach(cat => {
-  const card = document.createElement("button");
-  card.className = "cat";
-  card.innerHTML = `<img src="images/cats/${cat.id}-1.jpg" alt="${cat.name}" loading="lazy">
-    <div class="cat-info"><h3>${cat.name}</h3><p>${cat.sex}, ${cat.age}</p><p>${cat.short}</p></div>`;
-  card.addEventListener("click", () => openCat(cat));
-  list.appendChild(card);
-});
-
-function openCat(cat) {
-  const pics = Array.from({ length: cat.photos }, (_, i) =>
-    `<img src="images/cats/${cat.id}-${i + 1}.jpg" alt="${cat.name}, фото ${i + 1}">`
-  ).join("");
-
-  body.innerHTML = `<h2>${cat.name}</h2>
-    <p>${cat.sex}, ${cat.age}</p>
-    <div class="gallery">${pics}</div>
-    <p>${cat.story}</p>
-    <ul class="facts">${cat.facts.map(f => `<li>${f}</li>`).join("")}</ul>
-    <p><a class="btn" href="#contacts">Хочу познакомиться</a></p>`;
-  dialog.showModal();
-  body.querySelector(".btn").addEventListener("click", () => dialog.close());
-}
-
-dialog.querySelector(".close").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });

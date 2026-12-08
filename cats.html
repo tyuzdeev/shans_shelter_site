@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кошки приюта</title>
+<meta name="description" content="Частный приют для кошек в Новосибирске. Работаем с 2016 года: спасаем, лечим, пристраиваем.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pangolin&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/cats.css">
+<link rel="stylesheet" href="css/help.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="" width="48" height="48"><span>Шанс на десятую жизнь</span></a>
+  <nav><a href="cats.html" aria-current="page">Кошки</a><a href="help.html">Помочь</a><a href="contacts.html">Взять домой</a></nav>
+</header>
+
+<main>
+<section class="block"><h1>Ищут дом</h1><div id="filters" class="btns"><button class="chip" data-filter="all" aria-pressed="true">Все</button><button class="chip" data-filter="кошка">Кошки</button><button class="chip" data-filter="кот">Коты</button><button class="chip" data-filter="felv">С лейкозом</button><button class="chip" data-filter="fav">Избранные</button></div><div id="cat-list" class="cats"></div><p id="empty" hidden>Здесь пока никого нет.</p></section>
+</main>
+
+<footer>
+  <p>АНО Приют для кошек «Шанс на десятую жизнь», Новосибирск, с 2016 года</p>
+</footer>
+
+<script src="js/data/cats.js"></script>
+<script src="js/cards.js"></script>
+</body>
+</html>
