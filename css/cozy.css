@@ -83,3 +83,7 @@ footer a { color: #fff; margin: 0 8px; }
 @media (prefers-reduced-motion: reduce) {
   .cat, .window::before, .window::after { transition: none; }
 }
+
+footer .hand {
+  color: var(--apricot);
+}
